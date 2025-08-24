@@ -1,0 +1,88 @@
+body {
+      margin: 0;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #111;
+      font-family: 'Press Start 2P', cursive, Arial, sans-serif;
+      color: white;
+      height: 100vh;
+    }
+
+    #gameContainer {
+      position: relative;
+    }
+
+    canvas {
+      border: 4px solid #6a4ca3;
+      border-radius: 8px;
+      box-shadow: 0 0 20px rgba(106, 76, 163, 0.7);
+      display: block;
+    }
+
+    #scoreDisplay {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      font-size: 20px;
+      color: #ffdf6b;
+      text-shadow: 2px 2px 0 #000;
+      z-index: 10;
+    }
+
+    #startScreen, #gameOverScreen {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background-color: rgba(0, 0, 0, 0.8);
+      z-index: 20;
+    }
+
+    #gameOverScreen {
+      display: none;
+    }
+
+    h1 {
+      color: #ffdf6b;
+      font-size: 36px;
+      text-shadow: 4px 4px 0 #6a4ca3;
+      margin-bottom: 30px;
+    }
+
+    button {
+      background-color: #6a4ca3;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      font-family: inherit;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: all 0.2s;
+      box-shadow: 0 4px 0 #49376b;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 0 #49376b;
+    }
+
+    button:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 #49376b;
+    }
+
+    .instructions {
+      text-align: center;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      color: #ccc;
+    }
